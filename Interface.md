@@ -3,10 +3,10 @@
 # Browser
 
 # Details panel
-## Viewer
-## Components
-## Scene launcher
-## Attributes
+### Viewer
+### Components
+### Scene launcher
+### Attributes
 
 # Project browser
 
